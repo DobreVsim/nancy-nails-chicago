@@ -146,3 +146,25 @@ iframe {
   display: block;
   margin: 0 auto;
 }
+
+/* Text alignment */
+.left    { text-align: left; }
+.right   { text-align: right; }
+.justify { text-align: justify; }
+
+/* FAQ: ordered list as navigation */
+ol.faq-nav {
+  background-color: #f3e3de;
+  border-radius: 8px;
+  padding: 14px 14px 14px 40px;
+}
+
+ol.faq-nav a {
+  color: var(--accent-dark);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+ol.faq-nav a:hover {
+  text-decoration: underline;
+}
