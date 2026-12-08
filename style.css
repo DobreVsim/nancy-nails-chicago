@@ -82,3 +82,41 @@ footer {
   padding: 20px;
   border-top: 1px solid var(--line);
 }
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid var(--line);
+  padding: 10px;
+}
+
+th {
+  background-color: var(--accent);
+  color: #fff;
+  text-align: left;
+}
+
+tr:nth-child(even) td {
+  background-color: #fdf9f7;
+}
+
+td.price {
+  text-align: right;
+  font-weight: 600;
+}
+
+/* Description lists */
+dt {
+  font-weight: 600;
+  color: var(--accent-dark);
+  margin-top: 10px;
+}
+
+dd img {
+  width: 200px;
+  border-radius: 8px;
+}
