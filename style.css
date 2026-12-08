@@ -120,3 +120,19 @@ dd img {
   width: 200px;
   border-radius: 8px;
 }
+
+/* Nail shapes in a row */
+dl.shapes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+}
+
+dl.shapes div {
+  text-align: center;
+}
+
+dl.shapes dd {
+  margin: 0;
+}
